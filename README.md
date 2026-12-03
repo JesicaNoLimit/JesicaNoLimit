@@ -15,10 +15,7 @@
 
 </div>
 
----
-
-
-
+<img width="100%" src="./assets/divider.svg" alt="" />
 ## 🌌 About me
 
 Hi! I'm **Jesica Serrano**, also known as **Jesica No Limit**, a web developer based in Galicia, Spain.
@@ -60,7 +57,7 @@ const developer = {
 
 </div>
 
----
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 ## ⚡ Tech Stack
 
@@ -99,8 +96,7 @@ const developer = {
 
 </div>
 
----
-
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -194,10 +190,6 @@ A creative project combining web development, storytelling and interactive exper
 
 ---
 
-
-
-
-
 ## 📈 GitHub Analytics
 
 <div align="center">
@@ -214,9 +206,7 @@ A creative project combining web development, storytelling and interactive exper
 
 </div>
 
----
-
-
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 ## 🌌 Beyond the Code — Mindset.exe
 
@@ -336,8 +326,7 @@ while (alive) {
 }
 ```
 
----
-
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 ## 💜 Connect with me
 
