@@ -224,9 +224,7 @@ A creative project combining web development, storytelling and interactive exper
 
 </div>
 
-<img width="100%" src="./assets/divider.svg" alt="" />
-
-
+<img width="100%" src="./assets/stars.svg" alt="" />
 
 
 ## 🌌 Beyond the Code — Mindset.exe
@@ -338,9 +336,7 @@ while (alive) {
 }
 ```
 
-
-<img width="100%" src="./assets/stars.svg" alt="" />
-
+<br><br>
 
 ## 💜 Connect with me
 
@@ -362,12 +358,8 @@ while (alive) {
 
 ![Open to work](https://img.shields.io/badge/Available_for-Job_Opportunities-7E22CE?style=for-the-badge)
 
-**Stay curious. Keep coding. Create without limits.**
-
-<br>
-
-<sub>Made with 💜, coffee and code · Jesica No Limit</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:581C87,100:A855F7&height=120&section=footer" />
-
 </div>
+
+
+<img width="100%" src="./assets/footer.svg" alt="Stay curious. Keep creating. Jesica No Limit." />
+
