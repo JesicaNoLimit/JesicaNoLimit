@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:581C87,100:A855F7&height=220&section=header&text=JESICA%20NO%20LIMIT&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Code%20%7C%20Creativity%20%7C%20Technology&descAlignY=60&descSize=17" />
+<img width="100%" src="./assets/banner.svg" alt="Jesica No Limit — Developer Profile" />
 
 <a href="https://github.com/JesicaNoLimit">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Web+Developer;QA+%26+Automation+Enthusiast;Artificial+Intelligence+Explorer;Build+%7C+Test+%7C+Break+%7C+Improve" alt="Typing animation" />
@@ -16,6 +16,8 @@
 </div>
 
 ---
+
+
 
 ## 🌌 About me
 
