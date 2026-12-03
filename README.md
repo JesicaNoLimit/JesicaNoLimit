@@ -210,7 +210,23 @@ A creative project combining web development, storytelling and interactive exper
 </div>
 
 
-<img width="100%" src="./assets/stars.svg" alt="" />
+## 🐍 Contribution Galaxy
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JesicaNoLimit/JesicaNoLimit/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesicaNoLimit/JesicaNoLimit/output/github-snake-light.svg" />
+  <img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/JesicaNoLimit/JesicaNoLimit/output/github-snake-dark.svg" />
+</picture>
+
+*Every contribution is part of the journey.*
+
+</div>
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+
 
 
 ## 🌌 Beyond the Code — Mindset.exe
