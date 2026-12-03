@@ -7,6 +7,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Web+Developer;QA+%26+Automation+Enthusiast;Artificial+Intelligence+Explorer;Build+%7C+Test+%7C+Break+%7C+Improve" alt="Typing animation" />
 </a>
 
+
+
 <br>
 
 ![Location](https://img.shields.io/badge/Galicia-Spain-581C87?style=for-the-badge&logo=googlemaps&logoColor=white)
@@ -16,6 +18,7 @@
 </div>
 
 <img width="100%" src="./assets/divider.svg" alt="" />
+
 ## 🌌 About me
 
 Hi! I'm **Jesica Serrano**, also known as **Jesica No Limit**, a web developer based in Galicia, Spain.
@@ -188,7 +191,7 @@ A creative project combining web development, storytelling and interactive exper
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JesicaNoLimit/mini-mundo-interactivo)
 [![Play Now](https://img.shields.io/badge/Play_Now-DB2777?style=for-the-badge&logo=netlify&logoColor=white)](https://cielito-aventuras.netlify.app/)
 
----
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 ## 📈 GitHub Analytics
 
@@ -206,7 +209,9 @@ A creative project combining web development, storytelling and interactive exper
 
 </div>
 
-<img width="100%" src="./assets/divider.svg" alt="" />
+
+<img width="100%" src="./assets/stars.svg" alt="" />
+
 
 ## 🌌 Beyond the Code — Mindset.exe
 
@@ -326,7 +331,9 @@ while (alive) {
 }
 ```
 
-<img width="100%" src="./assets/divider.svg" alt="" />
+
+<img width="100%" src="./assets/stars.svg" alt="" />
+
 
 ## 💜 Connect with me
 
