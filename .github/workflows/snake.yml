@@ -1,0 +1,32 @@
+
+name: Generate Galaxy Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate Galaxy Snake SVG
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: JesicaNoLimit
+          outputs: |
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#F9A8D4&color_dots=#21262D,#3B185E,#6B21A8,#A855F7,#F472B6
+            dist/github-snake-light.svg?palette=github&color_snake=#A855F7&color_dots=#EBEDF0,#E9D5FF,#C084FC,#A855F7,#DB2777
+
+      - name: Publish Galaxy Snake
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
