@@ -1,0 +1,107 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+
+  <defs>
+    <radialGradient id="nebula">
+      <stop offset="0%" stop-color="#7928A8" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="title">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E9D5FF"/>
+      <stop offset="100%" stop-color="#F9A8D4"/>
+    </linearGradient>
+
+    <linearGradient id="line">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="stars" width="157" height="113" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="15" r="1" fill="#FFFFFF" opacity=".6"/>
+      <circle cx="58" cy="42" r=".7" fill="#C084FC"/>
+      <circle cx="115" cy="19" r="1.2" fill="#E9D5FF"/>
+      <circle cx="95" cy="85" r=".8" fill="#FFFFFF"/>
+      <circle cx="32" cy="95" r=".6" fill="#F472B6"/>
+      <circle cx="145" cy="65" r=".8" fill="#FFFFFF"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="12" fill="#0D1117"/>
+
+  <ellipse cx="220" cy="100" rx="430" ry="250" fill="url(#nebula)">
+    <animate attributeName="cx" values="180;310;180" dur="16s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <ellipse cx="1000" cy="240" rx="420" ry="240" fill="url(#nebula)">
+    <animate attributeName="cx" values="1000;850;1000" dur="20s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <rect width="1200" height="320" fill="url(#stars)">
+    <animate attributeName="opacity" values=".3;.9;.3" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <g fill="#E9D5FF">
+    <circle cx="160" cy="75" r="2">
+      <animate attributeName="opacity" values=".1;1;.1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="65" r="2.5">
+      <animate attributeName="opacity" values="1;.1;1" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="840" cy="265" r="2">
+      <animate attributeName="opacity" values=".1;1;.1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="290" cy="250" r="1.8">
+      <animate attributeName="opacity" values="1;.1;1" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <ellipse cx="600" cy="160" rx="520" ry="100"
+    transform="rotate(-10 600 160)"
+    fill="none" stroke="#A855F7" stroke-opacity=".22"/>
+
+  <ellipse cx="600" cy="160" rx="520" ry="100"
+    transform="rotate(10 600 160)"
+    fill="none" stroke="#F472B6" stroke-opacity=".16"/>
+
+  <text x="600" y="48" text-anchor="middle"
+    font-family="monospace" font-size="15"
+    letter-spacing="4" fill="#C084FC">
+    INITIALIZING DEVELOPER PROFILE
+  </text>
+
+  <text x="600" y="143" text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="65" font-weight="bold"
+    letter-spacing="5" fill="url(#title)">
+    JESICA NO LIMIT
+  </text>
+
+  <text x="600" y="185" text-anchor="middle"
+    font-family="monospace" font-size="20" fill="#E9D5FF">
+    WEB DEVELOPMENT · QA · AUTOMATION · AI
+  </text>
+
+  <rect x="200" y="207" width="800" height="2" fill="url(#line)"/>
+
+  <text x="600" y="245" text-anchor="middle"
+    font-family="monospace" font-size="21" fill="#D8B4FE">
+    Build | Test | Break | Improve
+  </text>
+
+  <circle cx="30" cy="292" r="4" fill="#4ADE80">
+    <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="45" y="297" font-family="monospace" font-size="13" fill="#A78BFA">
+    SYSTEM ONLINE
+  </text>
+
+  <text x="1170" y="297" text-anchor="end"
+    font-family="monospace" font-size="13" fill="#A78BFA">
+    NO_LIMIT.EXE
+  </text>
+
+</svg>
