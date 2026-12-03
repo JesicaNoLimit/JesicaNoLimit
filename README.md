@@ -221,23 +221,14 @@ A creative project combining web development, storytelling and interactive exper
 
 </div>
 
-```text
-┌──────────────────────────────────────────────┐
-│  ● ● ●         jesicanolimit / mindset.exe   │
-├──────────────────────────────────────────────┤
-│                                              │
-│  $ initialize --mindset                      │
-│                                              │
-│  [ OK ] Curiosity                            │
-│  [ OK ] Creativity                           │
-│  [ OK ] Problem-solving                      │
-│  [ OK ] Continuous learning                  │
-│  [ OK ] Growth mindset                       │
-│                                              │
-│  SYSTEM STATUS: Ready for new challenges_    │
-│                                              │
-└──────────────────────────────────────────────┘
-```
+
+<div align="center">
+
+<img width="100%" src="./assets/terminal.svg" alt="Mindset: curiosity, creativity, problem-solving, continuous learning and growth mindset." />
+
+</div>
+
+---
 
 <details>
 <summary><b>💡 My Philosophy</b></summary>
